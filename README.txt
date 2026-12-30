@@ -1,0 +1,2 @@
+FOXBAT Visual Studio 2 — TAIN
+Otpremite sadržaj foldera u GitHub repository i uključite Settings > Pages > main / root. Otvorite GitHub Pages URL. Kliknite element ili ga izaberite iz liste; promenite svojstva. Izvezite JSON i pošaljite dizajneru. Uvoz vraća izmene. Izmene su odvojene po stranici i jeziku. Nema automatskog objavljivanja niti čuvanja na serveru. Veliki video fajlovi povećavaju JSON i memoriju. Za lokalni pregled koristite HTTP server (python -m http.server), ne file://. Originalni sajt je u site/. Nije testirano u živom pregledaču.
