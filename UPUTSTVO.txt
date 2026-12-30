@@ -1,0 +1,6 @@
+FOXBAT TAIN – slanje dizajna
+1. Raspakujte ZIP. Zamenite samo index.html u korenu postojećeg GitHub repozitorijuma. Ne brišite site/ folder.
+2. Otvorite objavljeni editor, napravite malu izmenu i kliknite Pošalji dizajn. Unesite ime i pošaljite.
+3. Potvrdite aktivacioni email od FormSubmit na vladimircakarevicbps@gmail.com (proverite spam). Ponovite test nakon aktivacije.
+4. Primljeni TAIN-dizajn.json otvorite u editoru preko Uvezi.
+Ograničenje: 9 MiB JSON (uključuje nove slike/video u base64); veliki video može premašiti limit. CAPTCHA ili druga potvrda servisa može biti potrebna. Slanje nije testirano uživo. Projekat ide preko spoljnog servisa FormSubmit; email primaoca je vidljiv u javnom kodu.
